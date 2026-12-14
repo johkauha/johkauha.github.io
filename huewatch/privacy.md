@@ -32,10 +32,6 @@ The app's widgets, complications and controls read the same data on the watch. N
 
 Use **Settings → Forget bridge** in HueWatch to remove a bridge and its access key from your watch. Deleting the app removes the rest of the data it stored.
 
-## Children
-
-HueWatch collects no data from anyone, including children.
-
 ## Changes
 
 If this policy changes, the new version will be posted on this page with a new effective date.
